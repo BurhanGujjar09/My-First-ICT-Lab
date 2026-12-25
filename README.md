@@ -11,8 +11,13 @@ I am a first-semester university student.
 - Python
 - Agentic AI
 
-## Goal
+## Goal:
 To become an Ethical Hacker.
 
 **Course:** 
 Application of ICT Lab
+
+**##Hobbies:**
+- Gaming
+- Playing Cricket,Football,Badminton
+- Watching Movies
